@@ -1,1 +1,8 @@
-# my-portfolio
+# My portfolio
+
+My personal website, built by guide from *[Phantom](https://phantom.hackclub.com)* with **HTML** and **Tailwind**.
+
+- A super short about me and what I like.
+- A picture proved that <u>cows can fly</u>!
+
+![Banner](banner.png)
