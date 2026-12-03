@@ -4,5 +4,4 @@ My personal website, built by guide from *[Phantom](https://phantom.hackclub.com
 
 - A super short about me and what I like.
 - A picture proved that <u>cows can fly</u>!
-
-![Banner](banner.png)
+- A blog shows my thought about AI.
